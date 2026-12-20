@@ -1,4 +1,4 @@
-# Resume Builder & ATS Optimizer (Task 2 — Deterministic / No-LLM)
+# Resume Builder & ATS Optimizer
 
 A **Deterministic, zero-hallucination** Python backend and web app that tailors a student's resume to a target job description without inventing skills. It computes a transparent 0–100 ATS match score, isolates missing requirements as gaps, traces every resume bullet back to the profile, and verifies the generated one-page PDF via text extraction.
 
@@ -118,7 +118,7 @@ resume_ats_optimizer/
 
 ## AI Coding Tools Used & Manual Verification
 
-- **AI Tools Used:** Google Gemini (Project Structure and initial code generation).
+- **AI Tools Used:** Google Gemini (Project Structure, Initial code generation and Documentation).
 - **What I Checked Myself:**
   - Ran `python3 scripts/check_consistency.py` and verified all 10 independent runs produce a `0.00`-point spread (within the 3.0-point limit) with zero score increase across all three keyword-stuffing and duplication tests.
   - Verified that the `pypdf` check confirms the generated output is strictly 1 page, single-column, has selectable text, and preserves the candidate name, contact details, and section order.
