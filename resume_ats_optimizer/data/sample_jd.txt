@@ -1,0 +1,21 @@
+Role: AI/ML Engineering Intern
+
+About the Role
+We are looking for a Computer Science or Data Science student to help build reliable, measurable machine learning and NLP backend services.
+
+Responsibilities
+- Build and maintain Python backend APIs using FastAPI to serve machine learning and NLP models.
+- Design automated evaluation and benchmarking scripts in Pytest to measure model consistency and prevent regressions.
+- Work with PyTorch and Scikit-Learn to train, evaluate, and iterate on text classification pipelines.
+- Store and query structured experiment results in PostgreSQL and analyze metrics with Pandas.
+- Containerize services with Docker and collaborate using Git.
+
+Required Qualifications
+- Pursuing a Bachelor's degree in Computer Science, Data Science, or a related field.
+- Strong proficiency in Python, SQL, PostgreSQL, and REST APIs (FastAPI).
+- Hands-on experience with PyTorch, Scikit-Learn, Pandas, NLP, Docker, Git, and Pytest.
+- Experience with AWS and Kubernetes for cloud deployment.
+
+Preferred / Nice to Have
+- Experience with LangChain, RAG, or Vector Databases.
+- Familiarity with Apache Spark or CI/CD pipelines.

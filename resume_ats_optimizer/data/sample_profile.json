@@ -1,0 +1,104 @@
+{
+  "name": "Aarav Mehta",
+  "contact": {
+    "email": "aarav.mehta@example.edu",
+    "phone": "+91-90000-12345",
+    "location": "Pune, India",
+    "github": "github.com/aarav-mehta-demo",
+    "linkedin": "linkedin.com/in/aarav-mehta-demo"
+  },
+  "summary": "Final-year Computer Science undergraduate with hands-on experience building Python backend services, machine learning pipelines, and NLP evaluation tools.",
+  "skills": [
+    "Python",
+    "PyTorch",
+    "Scikit-Learn",
+    "Pandas",
+    "NumPy",
+    "FastAPI",
+    "SQL",
+    "PostgreSQL",
+    "Git",
+    "Docker",
+    "Pytest",
+    "NLP",
+    "REST APIs",
+    "HTML/CSS"
+  ],
+  "education": [
+    {
+      "institution": "Deccan Institute of Technology (Synthetic)",
+      "degree": "B.Tech",
+      "field_of_study": "Computer Science",
+      "start_date": "2023",
+      "end_date": "2027",
+      "gpa": "8.9/10",
+      "coursework": [
+        "Machine Learning",
+        "Natural Language Processing",
+        "Database Management Systems",
+        "Data Structures and Algorithms"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Machine Learning Research Intern",
+      "organization": "Campus AI Lab (Synthetic)",
+      "location": "Pune, India",
+      "start_date": "May 2026",
+      "end_date": "Jul 2026",
+      "bullets": [
+        "Built a Python and PyTorch text classification pipeline for student feedback datasets, improving macro-F1 from 0.74 to 0.85 across 12,000 labeled entries.",
+        "Designed an automated evaluation harness in Pytest to check model consistency across 5 random seeds and noisy text inputs.",
+        "Exposed inference endpoints using FastAPI and Docker, cutting p95 API latency from 420ms to 165ms.",
+        "Helped with weekly lab seminar slide formatting and room bookings."
+      ]
+    },
+    {
+      "role": "Software Developer Intern",
+      "organization": "EduTrack Systems (Synthetic)",
+      "location": "Remote",
+      "start_date": "Dec 2025",
+      "end_date": "Feb 2026",
+      "bullets": [
+        "Developed REST APIs in Python and FastAPI backed by PostgreSQL to manage attendance records for 1,200 active students.",
+        "Added idempotency keys and database unique constraints to eliminate duplicate submission bugs on slow campus networks.",
+        "Wrote SQL queries and Pandas scripts to generate weekly cohort analytics reports."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Resume-JD Skill Gap Analyzer",
+      "tech_stack": ["Python", "FastAPI", "Scikit-Learn", "Pytest"],
+      "link": "github.com/aarav-mehta-demo/skill-gap-analyzer",
+      "date": "Sep 2026",
+      "bullets": [
+        "Implemented a deterministic TF-IDF and skill-taxonomy matcher in Python and Scikit-Learn to compare student resumes against job descriptions.",
+        "Added automated unit tests in Pytest verifying zero score drift across repeated runs and resistance to keyword stuffing."
+      ]
+    },
+    {
+      "name": "Campus Attendance Tracker",
+      "tech_stack": ["Python", "FastAPI", "PostgreSQL", "Docker"],
+      "link": "github.com/aarav-mehta-demo/attendance-tracker",
+      "date": "Apr 2026",
+      "bullets": [
+        "Built an attendance web service used by 60 college club members with PostgreSQL persistence and Docker Compose deployment.",
+        "Reduced duplicate check-in entries from 20 per week to zero by adding request IDs and unique database constraints."
+      ]
+    },
+    {
+      "name": "Static College Event Website",
+      "tech_stack": ["HTML/CSS", "Git"],
+      "link": "github.com/aarav-mehta-demo/fest-site",
+      "date": "Jan 2025",
+      "bullets": [
+        "Created responsive HTML/CSS pages for an annual college cultural festival schedule."
+      ]
+    }
+  ],
+  "certifications": [
+    "Deep Learning Specialization (Synthetic Certificate, 2026)"
+  ]
+}
